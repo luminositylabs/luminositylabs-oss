@@ -1,0 +1,4 @@
+poms = ["./pom.xml", "testing/pom.xml"]
+branches = ["jdk8", "jdk11", "jdk17", "jdk21", "jdk25", "jdk26", "jdk27", "main"]
+main-branches = ["main"]
+maintenance-branches = ["jdk8", "jdk11", "jdk17", "jdk21", "jdk25", "jdk26", "jdk27"]
